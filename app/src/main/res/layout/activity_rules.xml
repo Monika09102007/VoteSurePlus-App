@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Election Rules - Do's &amp; Don'ts"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <!-- DO's Card -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        card_view:cardCornerRadius="16dp"
+        card_view:cardElevation="8dp"
+        android:backgroundTint="#E8F5E9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✅ DO's"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Know election laws, rules, and procedures clearly.\n
+• Verify your name in the correct electoral roll before contesting.\n
+• Ensure you meet all qualifications and are not disqualified.\n
+• Fill nomination form correctly with required affidavits (Form 3-A / Form 4).\n
+• File nomination before the due date with the Returning Officer.\n
+• Ensure proposer’s name is in the correct electoral roll.\n
+• File nominations (maximum four) properly if needed.\n
+• Contest for only one post (Ward Member or President).\n
+• Pay the required deposit and attach receipt.\n
+• Obtain nomination receipt and attend scrutiny process.\n
+• Confirm acceptance of nomination after scrutiny.\n
+•Submit Form A &amp; B for symbol allotment on time.\n
+• Appoint election, polling, and counting agents properly.\n
+• Obtain polling station list and election notices.\n
+• Issue identification slips without symbol or request for vote.\n
+• Campaign fairly without gifts, threats, or inducements.\n
+• Cooperate for free and fair elections.\n
+• Maintain election expense records and submit within 30 days after results."
+            android:textSize="15sp"
+            android:lineSpacingExtra="4dp"/>
+    </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- DON'Ts Card -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        card_view:cardCornerRadius="16dp"
+        card_view:cardElevation="8dp"
+        android:backgroundTint="#FFEBEE">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="❌ DON'Ts"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#C62828"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Do not use illegal practices or force voters/candidates.\n
+• Do not disturb peaceful election process.\n
+• Do not use religion, caste, or communal appeals for votes.\n
+• Do not create hatred or tension among communities.\n
+• Do not spread false personal allegations about opponents.\n
+• Do not arrange transport for voters.\n
+• Do not exceed election expenditure limit.\n
+• Do not misuse government officials for campaigning.\n
+• Do not create violence or confusion inside/outside polling stations.\n
+• Do not hold meetings/processions on poll day or 2 days before.\n
+• Do not campaign within 100 meters of polling station.\n
+• Do not tamper with election notices or ballot papers.\n
+• Do not damage ballot boxes or seals.\n
+• Do not encourage impersonation.\n
+• Do not threaten or prevent voters from voting.\n
+• Do not use loudspeakers near polling areas.\n
+• Do not distribute liquor or prohibited items before or on polling day."
+            android:textSize="15sp"
+            android:lineSpacingExtra="4dp"/>
+    </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>
+
+

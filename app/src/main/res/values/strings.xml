@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">VoteSureplus</string>
+
+    <string name="title">VoteSure Plus</string>
+    <string name="subtitle">Secure Transparent Responsible Voting</string>
+
+    <string name="voter_btn">Voter Registration</string>
+    <string name="admin_btn">Admin Login</string>
+    <string name="result_btn">Results</string>
+    <string name="rules_btn">Rules &amp; Regulations</string>
+
+    <string name="rules_text">
+Rules and Guidelines:
+
+• Vote only once
+• Do not share Aadhaar or OTP
+• Voting is confidential
+    </string>
+</resources>
